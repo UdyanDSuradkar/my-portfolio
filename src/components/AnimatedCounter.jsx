@@ -14,7 +14,9 @@ const AnimatedCounter = () => {
             <div className="counter-number text-white text-5xl font-bold mb-2">
               <CountUp suffix={item.suffix} end={item.value} />
             </div>
-            <div className="text-white-50 text-lg">{item.label}</div>
+            <div className="text-white-50 text-lg items-center justify-center">
+              {item.label}
+            </div>
           </div>
         ))}
       </div>

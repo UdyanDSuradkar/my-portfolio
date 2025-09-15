@@ -50,7 +50,7 @@ const ShowcaseSection = () => {
           {/* LEFT: Showcase Text */}
           <div className="first-project-wrapper" ref={project1Ref}>
             <div className="image-wrapper">
-              <img src="/images/project1.png" alt="Ryde" />
+              <img src="/images/Know-co-Thumb.png" alt="Covid" />
             </div>
             <div className="text-content">
               <h2>KnowCOVID</h2>

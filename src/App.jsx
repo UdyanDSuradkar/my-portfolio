@@ -17,8 +17,8 @@ const App = () => (
     {/* <LogoShowcase /> */}
     <FeatureCards />
     <Experience />
-    {/*<TechStack />
-    <Testimonials /> */}
+    <TechStack />
+    {/* <Testimonials /> */}
     <Contact />
     <Footer />
   </>
